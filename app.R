@@ -11,6 +11,7 @@ library(gtsummary)
 library(gt)
 library(survival)
 library(ggsurvfit)
+library(broom.helpers)
 
 # ---- Data (ADaM from the cdisc-adam-pipeline project) ----
 adsl  <- readRDS("data/adsl.rds")
