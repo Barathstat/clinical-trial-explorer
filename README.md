@@ -1,3 +1,6 @@
+
+**Live app:** https://barath-raju.shinyapps.io/clinical-trial-explorer/
+
 # Clinical Trial Explorer (R Shiny)
 
 An interactive R Shiny app for exploring safety and time-to-event results from the public **CDISC pilot study (CDISCPILOT01)**, a randomized, placebo-controlled trial of xanomeline (low and high dose, transdermal patch) in Alzheimer's disease.
